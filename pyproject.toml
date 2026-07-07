@@ -1,11 +1,10 @@
 [project]
 name = "lab6"
 version = "0.2.0"
-description = "This is a CRUD compliant event booking cli for Fountain View Hall"
-readme = "README.md"
+description = ""
 requires-python = ">=3.13"
 dependencies = [
-    "pandas"
+    
 ]
 
 [tool.pytest.ini_options]
@@ -30,7 +29,7 @@ build-backend = "hatchling.build"
 [dependency-groups]
 dev = [
     "lefthook>=2.1.9",
-    "pytest>=9.0.3",
+    "pytest>=9.1.1",
     "pytest-cov>=7.1.0",
 ]
 
